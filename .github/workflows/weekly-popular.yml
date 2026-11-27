@@ -1,0 +1,53 @@
+# 독서로그 인기 도서 목록(popular.json) 매주 자동 갱신.
+# 매주 월요일 아침(한국 시간 07:00 무렵) 정보나루 최근 30일 인기대출 순위를 받아 popular.json을 바꿔 올린다.
+# GitHub Pages가 바로 다시 배포하고, 앱은 7일 캐시라 일주일 안에 새 순위를 받는다.
+#
+# 저장소 비밀값(Settings > Secrets and variables > Actions), 둘 다 없어도 돈다:
+#   KAKAO_REST_API_KEY  새로 순위에 든 책의 표지·출판사(없으면 지난주에도 있던 책만 표지가 남는다)
+#   DATA4LIBRARY_KEY    정보나루 API 키. 비어 있으면 키 없이 정보나루 공개 CSV로 받는다.
+#                       해외 서버에서 공개 CSV가 막히면 이 키를 넣는다.
+# 받기가 깨지면(장르마다 30권 미만 등) 파일을 바꾸지 않고 실패로 끝난다 → 지난주 목록이 그대로 남는다.
+# 손으로 바로 돌리기: Actions 탭 > weekly popular > Run workflow.
+name: weekly popular
+
+on:
+  schedule:
+    - cron: "0 22 * * 0" # 일요일 22:00 UTC = 월요일 07:00 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-popular
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 인기 도서 받기
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          DATA4LIBRARY_KEY: ${{ secrets.DATA4LIBRARY_KEY }}
+          PYTHONIOENCODING: utf-8
+        run: python -I popular_fetch.py --out popular.json
+
+      - name: 바뀌었으면 올리기
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add popular.json
+          if git diff --cached --quiet; then
+            echo "바뀐 것 없음"
+            exit 0
+          fi
+          git commit -m "weekly popular $(date -u +%F)"
+          git push
