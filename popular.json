@@ -153,16 +153,6 @@
     },
     {
      "rank": 13,
-     "isbn13": "9791199305304",
-     "title": "자몽살구클럽",
-     "author": "한로로",
-     "publisher": "어센틱",
-     "year": 2025,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6973059?timestamp=20261003131033"
-    },
-    {
-     "rank": 14,
      "isbn13": "9791141618575",
      "title": "그랬다고 적었다",
      "author": "김애란",
@@ -172,6 +162,16 @@
      "cover_url": "https://t1.daumcdn.net/lbook/image/7278442?timestamp=20260910122406",
      "genre": "essay",
      "genre_name": "에세이"
+    },
+    {
+     "rank": 14,
+     "isbn13": "9791199305304",
+     "title": "자몽살구클럽",
+     "author": "한로로",
+     "publisher": "어센틱",
+     "year": 2025,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6973059?timestamp=20261003131033"
     },
     {
      "rank": 15,
@@ -267,18 +267,6 @@
     },
     {
      "rank": 23,
-     "isbn13": "9791124038192",
-     "title": "나의 완벽한 장례식",
-     "author": "조현선",
-     "publisher": "북로망스",
-     "year": 2026,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/7123816?timestamp=20260501123835",
-     "genre": "novel",
-     "genre_name": "소설"
-    },
-    {
-     "rank": 24,
      "isbn13": "9788949123493",
      "title": "순례 주택",
      "author": "유은실",
@@ -286,6 +274,18 @@
      "year": 2023,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/5619291?timestamp=20260314121655",
+     "genre": "novel",
+     "genre_name": "소설"
+    },
+    {
+     "rank": 24,
+     "isbn13": "9791124038192",
+     "title": "나의 완벽한 장례식",
+     "author": "조현선",
+     "publisher": "북로망스",
+     "year": 2026,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/7123816?timestamp=20260501123835",
      "genre": "novel",
      "genre_name": "소설"
     },
@@ -361,18 +361,6 @@
     },
     {
      "rank": 31,
-     "isbn13": "9791162540640",
-     "title": "아주 작은 습관의 힘",
-     "author": "제임스 클리어",
-     "publisher": "비즈니스북스",
-     "year": 2019,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/4881578?timestamp=20261106122553",
-     "genre": "humanities",
-     "genre_name": "인문"
-    },
-    {
-     "rank": 32,
      "isbn13": "9791124497029",
      "title": "사춘기 엄마의 오장육부",
      "author": "나민애",
@@ -382,6 +370,18 @@
      "cover_url": "https://t1.daumcdn.net/lbook/image/7200217?timestamp=20260812143056",
      "genre": "essay",
      "genre_name": "에세이"
+    },
+    {
+     "rank": 32,
+     "isbn13": "9791162540640",
+     "title": "아주 작은 습관의 힘",
+     "author": "제임스 클리어",
+     "publisher": "비즈니스북스",
+     "year": 2019,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/4881578?timestamp=20261106122553",
+     "genre": "humanities",
+     "genre_name": "인문"
     },
     {
      "rank": 33,
@@ -431,16 +431,6 @@
     },
     {
      "rank": 37,
-     "isbn13": "9791191824582",
-     "title": "태양 아래 올리브",
-     "author": "김초엽",
-     "publisher": "자이언트북스",
-     "year": 2026,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/7267274?timestamp=20261118120957"
-    },
-    {
-     "rank": 38,
      "isbn13": "9791168344044",
      "title": "지푸라기 왕관을 쓴 여자",
      "author": "박상영",
@@ -450,6 +440,16 @@
      "cover_url": "https://t1.daumcdn.net/lbook/image/7262801?timestamp=20261003131131",
      "genre": "novel",
      "genre_name": "소설"
+    },
+    {
+     "rank": 38,
+     "isbn13": "9791191824582",
+     "title": "태양 아래 올리브",
+     "author": "김초엽",
+     "publisher": "자이언트북스",
+     "year": 2026,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/7267274?timestamp=20261118120957"
     },
     {
      "rank": 39,
@@ -501,15 +501,13 @@
     },
     {
      "rank": 43,
-     "isbn13": "9788936438838",
-     "title": "아버지의 해방일지",
-     "author": "정지아",
-     "publisher": "창비",
-     "year": 2022,
+     "isbn13": "9791192559100",
+     "title": "니체의 초월자",
+     "author": "프리드리히 니체",
+     "publisher": "히읏",
+     "year": 2025,
      "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6150269?timestamp=20260828123200",
-     "genre": "novel",
-     "genre_name": "소설"
+     "cover_url": "https://t1.daumcdn.net/lbook/image/7058797?timestamp=20260715124140"
     },
     {
      "rank": 44,
@@ -525,16 +523,6 @@
     },
     {
      "rank": 45,
-     "isbn13": "9791192559100",
-     "title": "니체의 초월자",
-     "author": "프리드리히 니체",
-     "publisher": "히읏",
-     "year": 2025,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/7058797?timestamp=20260715124140"
-    },
-    {
-     "rank": 46,
      "isbn13": "9788954681179",
      "title": "밝은 밤",
      "author": "최은영",
@@ -542,6 +530,18 @@
      "year": 2021,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/5792313?timestamp=20260929122951",
+     "genre": "novel",
+     "genre_name": "소설"
+    },
+    {
+     "rank": 46,
+     "isbn13": "9788936438838",
+     "title": "아버지의 해방일지",
+     "author": "정지아",
+     "publisher": "창비",
+     "year": 2022,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6150269?timestamp=20260828123200",
      "genre": "novel",
      "genre_name": "소설"
     },
@@ -571,18 +571,6 @@
     },
     {
      "rank": 49,
-     "isbn13": "9791169851053",
-     "title": "어른의 행복은 조용하다",
-     "author": "태수",
-     "publisher": "페이지2북스",
-     "year": 2024,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6752814?timestamp=20260716122812",
-     "genre": "essay",
-     "genre_name": "에세이"
-    },
-    {
-     "rank": 50,
      "isbn13": "9791192372730",
      "title": "위버멘쉬",
      "author": "프리드리히 니체",
@@ -592,6 +580,18 @@
      "cover_url": "https://t1.daumcdn.net/lbook/image/6851843?timestamp=20260625122245",
      "genre": "humanities",
      "genre_name": "인문"
+    },
+    {
+     "rank": 50,
+     "isbn13": "9791169851053",
+     "title": "어른의 행복은 조용하다",
+     "author": "태수",
+     "publisher": "페이지2북스",
+     "year": 2024,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6752814?timestamp=20260716122812",
+     "genre": "essay",
+     "genre_name": "에세이"
     }
    ]
   },
@@ -781,16 +781,6 @@
     },
     {
      "rank": 19,
-     "isbn13": "9791124038192",
-     "title": "나의 완벽한 장례식",
-     "author": "조현선",
-     "publisher": "북로망스",
-     "year": 2026,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/7123816?timestamp=20260501123835"
-    },
-    {
-     "rank": 20,
      "isbn13": "9788949123493",
      "title": "순례 주택",
      "author": "유은실",
@@ -798,6 +788,16 @@
      "year": 2023,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/5619291?timestamp=20260314121655"
+    },
+    {
+     "rank": 20,
+     "isbn13": "9791124038192",
+     "title": "나의 완벽한 장례식",
+     "author": "조현선",
+     "publisher": "북로망스",
+     "year": 2026,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/7123816?timestamp=20260501123835"
     },
     {
      "rank": 21,
@@ -881,16 +881,6 @@
     },
     {
      "rank": 29,
-     "isbn13": "9788936438838",
-     "title": "아버지의 해방일지",
-     "author": "정지아",
-     "publisher": "창비",
-     "year": 2022,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6150269?timestamp=20260828123200"
-    },
-    {
-     "rank": 30,
      "isbn13": "9788956609959",
      "title": "종의 기원",
      "author": "정유정",
@@ -900,7 +890,7 @@
      "cover_url": "https://t1.daumcdn.net/lbook/image/737751?timestamp=20260508110901"
     },
     {
-     "rank": 31,
+     "rank": 30,
      "isbn13": "9788954681179",
      "title": "밝은 밤",
      "author": "최은영",
@@ -910,7 +900,27 @@
      "cover_url": "https://t1.daumcdn.net/lbook/image/5792313?timestamp=20260929122951"
     },
     {
+     "rank": 31,
+     "isbn13": "9788936438838",
+     "title": "아버지의 해방일지",
+     "author": "정지아",
+     "publisher": "창비",
+     "year": 2022,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6150269?timestamp=20260828123200"
+    },
+    {
      "rank": 32,
+     "isbn13": "9791167903662",
+     "title": "매스커레이드 라이프",
+     "author": "히가시노 게이고",
+     "publisher": "현대문학",
+     "year": 2026,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/7247715?timestamp=20260912123048"
+    },
+    {
+     "rank": 33,
      "isbn13": "9791165341909",
      "title": "달러구트 꿈 백화점",
      "author": "이미예",
@@ -920,7 +930,7 @@
      "cover_url": "https://t1.daumcdn.net/lbook/image/5416922?timestamp=20260701140519"
     },
     {
-     "rank": 33,
+     "rank": 34,
      "isbn13": "9788936456894",
      "title": "페인트",
      "author": "이희영",
@@ -928,16 +938,6 @@
      "year": 2023,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/4930111?timestamp=20261107122355"
-    },
-    {
-     "rank": 34,
-     "isbn13": "9791167903662",
-     "title": "매스커레이드 라이프",
-     "author": "히가시노 게이고",
-     "publisher": "현대문학",
-     "year": 2026,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/7247715?timestamp=20260912123048"
     },
     {
      "rank": 35,
@@ -981,16 +981,6 @@
     },
     {
      "rank": 39,
-     "isbn13": "9788998441074",
-     "title": "나는 소망한다 내게 금지된 것을",
-     "author": "양귀자",
-     "publisher": "쓰다",
-     "year": 2019,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/4926503?timestamp=20240907130440"
-    },
-    {
-     "rank": 40,
      "isbn13": "9791190090261",
      "title": "천 개의 파랑",
      "author": "천선란",
@@ -998,6 +988,16 @@
      "year": 2020,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/5446629?timestamp=20260429141735"
+    },
+    {
+     "rank": 40,
+     "isbn13": "9788998441074",
+     "title": "나는 소망한다 내게 금지된 것을",
+     "author": "양귀자",
+     "publisher": "쓰다",
+     "year": 2019,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/4926503?timestamp=20240907130440"
     },
     {
      "rank": 41,
@@ -1207,16 +1207,6 @@
     },
     {
      "rank": 11,
-     "isbn13": "9791141603373",
-     "title": "백지 앞에서",
-     "author": "최은영",
-     "publisher": "문학동네",
-     "year": 2026,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/7206481?timestamp=20261003131118"
-    },
-    {
-     "rank": 12,
      "isbn13": "9791162145418",
      "title": "구원에게",
      "author": "정영욱",
@@ -1224,6 +1214,16 @@
      "year": 2026,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/7146921?timestamp=20260821123628"
+    },
+    {
+     "rank": 12,
+     "isbn13": "9791141603373",
+     "title": "백지 앞에서",
+     "author": "최은영",
+     "publisher": "문학동네",
+     "year": 2026,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/7206481?timestamp=20261003131118"
     },
     {
      "rank": 13,
@@ -1297,16 +1297,6 @@
     },
     {
      "rank": 20,
-     "isbn13": "9791187119845",
-     "title": "나는 나로 살기로 했다",
-     "author": "김수현",
-     "publisher": "마음의숲",
-     "year": 2020,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/1642290?timestamp=20261120110213"
-    },
-    {
-     "rank": 21,
      "isbn13": "9791124065785",
      "title": "기쁨에도 슬픔에도 아랑곳없이",
      "author": "박준",
@@ -1314,6 +1304,16 @@
      "year": 2026,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/7290036?timestamp=20261001124217"
+    },
+    {
+     "rank": 21,
+     "isbn13": "9791187119845",
+     "title": "나는 나로 살기로 했다",
+     "author": "김수현",
+     "publisher": "마음의숲",
+     "year": 2020,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/1642290?timestamp=20261120110213"
     },
     {
      "rank": 22,
@@ -1407,16 +1407,6 @@
     },
     {
      "rank": 31,
-     "isbn13": "9791195522125",
-     "title": "언어의 온도",
-     "author": "이기주",
-     "publisher": "말글터",
-     "year": 2016,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/1661061?timestamp=20261008110753"
-    },
-    {
-     "rank": 32,
      "isbn13": "9791169852166",
      "title": "불행에 몰두하지 않는다",
      "author": "정지우",
@@ -1424,6 +1414,16 @@
      "year": 2026,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/7277742?timestamp=20260813122935"
+    },
+    {
+     "rank": 32,
+     "isbn13": "9791195522125",
+     "title": "언어의 온도",
+     "author": "이기주",
+     "publisher": "말글터",
+     "year": 2016,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/1661061?timestamp=20261008110753"
     },
     {
      "rank": 33,
@@ -1517,16 +1517,6 @@
     },
     {
      "rank": 42,
-     "isbn13": "9788952236753",
-     "title": "모리와 함께한 화요일",
-     "author": "미치 앨봄",
-     "publisher": "살림",
-     "year": 2017,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/635113?timestamp=20230610142647"
-    },
-    {
-     "rank": 43,
      "isbn13": "9788954683371",
      "title": "H마트에서 울다",
      "author": "미셸 자우너",
@@ -1534,6 +1524,16 @@
      "year": 2022,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/6015290?timestamp=20260408150550"
+    },
+    {
+     "rank": 43,
+     "isbn13": "9788952236753",
+     "title": "모리와 함께한 화요일",
+     "author": "미치 앨봄",
+     "publisher": "살림",
+     "year": 2017,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/635113?timestamp=20230610142647"
     },
     {
      "rank": 44,
@@ -1923,16 +1923,6 @@
     },
     {
      "rank": 32,
-     "isbn13": "9791165703523",
-     "title": "(한 줄 코드로 재밌게 읽고 평생 기억하는) 서경석의 한국사 한 권",
-     "author": "서경석",
-     "publisher": "창비교육",
-     "year": 2025,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6970087?timestamp=20251106152952"
-    },
-    {
-     "rank": 33,
      "isbn13": "9791193650370",
      "title": "너는 원래 괜찮은 사람이야",
      "author": "윤지영",
@@ -1940,6 +1930,16 @@
      "year": 2026,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/7266856?timestamp=20261010121132"
+    },
+    {
+     "rank": 33,
+     "isbn13": "9791165703523",
+     "title": "(한 줄 코드로 재밌게 읽고 평생 기억하는) 서경석의 한국사 한 권",
+     "author": "서경석",
+     "publisher": "창비교육",
+     "year": 2025,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6970087?timestamp=20251106152952"
     },
     {
      "rank": 34,
@@ -2043,36 +2043,16 @@
     },
     {
      "rank": 44,
-     "isbn13": "9791169850445",
-     "title": "남에게 보여주려고 인생을 낭비하지 마라",
-     "author": "아르투어 쇼펜하우어",
-     "publisher": "페이지2북스",
-     "year": 2023,
+     "isbn13": "9791130621968",
+     "title": "역사의 쓸모",
+     "author": "최태성",
+     "publisher": "다산초당",
+     "year": 2019,
      "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6465886?timestamp=20260411121553"
+     "cover_url": "https://t1.daumcdn.net/lbook/image/4972082?timestamp=20261015113039"
     },
     {
      "rank": 45,
-     "isbn13": "9788965965046",
-     "title": "도파민네이션",
-     "author": "애나 렘키",
-     "publisher": "흐름출판",
-     "year": 2022,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6042393?timestamp=20261124121136"
-    },
-    {
-     "rank": 46,
-     "isbn13": "9791130657875",
-     "title": "Who? 아이브",
-     "author": "조약돌",
-     "publisher": "다산어린이",
-     "year": 2025,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6749824?timestamp=20260911141509"
-    },
-    {
-     "rank": 47,
      "isbn13": "9791199491755",
      "title": "한번 시작하면 잠들 수 없는 세계사",
      "author": "김도형",
@@ -2082,14 +2062,34 @@
      "cover_url": "https://t1.daumcdn.net/lbook/image/7061943?timestamp=20261028123251"
     },
     {
-     "rank": 48,
-     "isbn13": "9791130621968",
-     "title": "역사의 쓸모",
-     "author": "최태성",
-     "publisher": "다산초당",
-     "year": 2019,
+     "rank": 46,
+     "isbn13": "9791169850445",
+     "title": "남에게 보여주려고 인생을 낭비하지 마라",
+     "author": "아르투어 쇼펜하우어",
+     "publisher": "페이지2북스",
+     "year": 2023,
      "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/4972082?timestamp=20261015113039"
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6465886?timestamp=20260411121553"
+    },
+    {
+     "rank": 47,
+     "isbn13": "9791130657875",
+     "title": "Who? 아이브",
+     "author": "조약돌",
+     "publisher": "다산어린이",
+     "year": 2025,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6749824?timestamp=20260911141509"
+    },
+    {
+     "rank": 48,
+     "isbn13": "9788965965046",
+     "title": "도파민네이션",
+     "author": "애나 렘키",
+     "publisher": "흐름출판",
+     "year": 2022,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6042393?timestamp=20261124121136"
     },
     {
      "rank": 49,
@@ -2369,16 +2369,6 @@
     },
     {
      "rank": 26,
-     "isbn13": "9791130637037",
-     "title": "왜 일하는가",
-     "author": "이나모리 가즈오",
-     "publisher": "다산북스",
-     "year": 2021,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/5641665?timestamp=20260521120948"
-    },
-    {
-     "rank": 27,
      "isbn13": "9788959893546",
      "title": "돈, 뜨겁게 사랑하고 차갑게 다루어라",
      "author": "앙드레 코스톨라니",
@@ -2386,6 +2376,16 @@
      "year": 2015,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/819036?timestamp=20260619110858"
+    },
+    {
+     "rank": 27,
+     "isbn13": "9791130637037",
+     "title": "왜 일하는가",
+     "author": "이나모리 가즈오",
+     "publisher": "다산북스",
+     "year": 2021,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/5641665?timestamp=20260521120948"
     },
     {
      "rank": 28,
@@ -2439,16 +2439,6 @@
     },
     {
      "rank": 33,
-     "isbn13": "9788995563502",
-     "title": "부의 인문학",
-     "author": "우석",
-     "publisher": "오픈마인드",
-     "year": 2019,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/5091902?timestamp=20251213130412"
-    },
-    {
-     "rank": 34,
      "isbn13": "9791194634737",
      "title": "캔들차트 하나로 끝내는 추세추종 투자",
      "author": "성승현",
@@ -2458,17 +2448,17 @@
      "cover_url": "https://t1.daumcdn.net/lbook/image/7108113?timestamp=20260719144809"
     },
     {
-     "rank": 35,
-     "isbn13": "9791175780262",
-     "title": "돈 때문에 불안하다는 착각",
-     "author": "다우치 마나부",
-     "publisher": "부키",
-     "year": 2026,
+     "rank": 34,
+     "isbn13": "9788995563502",
+     "title": "부의 인문학",
+     "author": "우석",
+     "publisher": "오픈마인드",
+     "year": 2019,
      "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/7232206?timestamp=20260912123016"
+     "cover_url": "https://t1.daumcdn.net/lbook/image/5091902?timestamp=20251213130412"
     },
     {
-     "rank": 36,
+     "rank": 35,
      "isbn13": "9791160643893",
      "title": "천만 원으로 시작해 매달 500만 원 받는 ETF 월배당머신",
      "author": "평온, 김지형",
@@ -2476,6 +2466,16 @@
      "year": 2026,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/7221904?timestamp=20261104120843"
+    },
+    {
+     "rank": 36,
+     "isbn13": "9791175780262",
+     "title": "돈 때문에 불안하다는 착각",
+     "author": "다우치 마나부",
+     "publisher": "부키",
+     "year": 2026,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/7232206?timestamp=20260912123016"
     },
     {
      "rank": 37,
@@ -2509,6 +2509,16 @@
     },
     {
      "rank": 40,
+     "isbn13": "9791130630762",
+     "title": "아비투스",
+     "author": "도리스 메르틴",
+     "publisher": "다산초당",
+     "year": 2020,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/5433132?timestamp=20260918120131"
+    },
+    {
+     "rank": 41,
      "isbn13": "9791164847983",
      "title": "ETF 투자의 모든 것",
      "author": "문일호",
@@ -2518,7 +2528,7 @@
      "cover_url": "https://t1.daumcdn.net/lbook/image/6987173?timestamp=20261017121556"
     },
     {
-     "rank": 41,
+     "rank": 42,
      "isbn13": "9791139716146",
      "title": "행동하지 않으면 인생은 바뀌지 않는다",
      "author": "브라이언 트레이시",
@@ -2526,16 +2536,6 @@
      "year": 2024,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/6770162?timestamp=20260123151045"
-    },
-    {
-     "rank": 42,
-     "isbn13": "9791130630762",
-     "title": "아비투스",
-     "author": "도리스 메르틴",
-     "publisher": "다산초당",
-     "year": 2020,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/5433132?timestamp=20260918120131"
     },
     {
      "rank": 43,
@@ -2549,16 +2549,6 @@
     },
     {
      "rank": 44,
-     "isbn13": "9791194530466",
-     "title": "부의 심리학",
-     "author": "김경일",
-     "publisher": "포레스트북스",
-     "year": 2025,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6939904?timestamp=20250801143621"
-    },
-    {
-     "rank": 45,
      "isbn13": "9791175488595",
      "title": "100세까지 월 500만 원 받는 ETF 연금 수업",
      "author": "제도권주식분석",
@@ -2566,6 +2556,16 @@
      "year": 2026,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/7269334?timestamp=20260826144905"
+    },
+    {
+     "rank": 45,
+     "isbn13": "9791194530466",
+     "title": "부의 심리학",
+     "author": "김경일",
+     "publisher": "포레스트북스",
+     "year": 2025,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6939904?timestamp=20250801143621"
     },
     {
      "rank": 46,
@@ -2795,16 +2795,6 @@
     },
     {
      "rank": 18,
-     "isbn13": "9791198682550",
-     "title": "너에게 들려주는 단단한 말",
-     "author": "김종원",
-     "publisher": "퍼스트펭귄",
-     "year": 2024,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6673821?timestamp=20260110151913"
-    },
-    {
-     "rank": 19,
      "isbn13": "9791170400523",
      "title": "이어령의 마지막 수업",
      "author": "김지수, 이어령",
@@ -2812,6 +2802,16 @@
      "year": 2021,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/5879321?timestamp=20260325150004"
+    },
+    {
+     "rank": 19,
+     "isbn13": "9791198682550",
+     "title": "너에게 들려주는 단단한 말",
+     "author": "김종원",
+     "publisher": "퍼스트펭귄",
+     "year": 2024,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6673821?timestamp=20260110151913"
     },
     {
      "rank": 20,
@@ -2875,16 +2875,6 @@
     },
     {
      "rank": 26,
-     "isbn13": "9788965746669",
-     "title": "당신이 옳다",
-     "author": "정혜신",
-     "publisher": "해냄출판사",
-     "year": 2018,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/3757263?timestamp=20260521111336"
-    },
-    {
-     "rank": 27,
      "isbn13": "9791130629636",
      "title": "애쓰지 않고 편안하게",
      "author": "김수현",
@@ -2892,6 +2882,16 @@
      "year": 2020,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/5370606?timestamp=20260122140737"
+    },
+    {
+     "rank": 27,
+     "isbn13": "9788965746669",
+     "title": "당신이 옳다",
+     "author": "정혜신",
+     "publisher": "해냄출판사",
+     "year": 2018,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/3757263?timestamp=20260521111336"
     },
     {
      "rank": 28,
@@ -2925,16 +2925,6 @@
     },
     {
      "rank": 31,
-     "isbn13": "9791139729351",
-     "title": "사이토 히토리의 어떻게 살 것인가",
-     "author": "사이토 히토리",
-     "publisher": "현대지성",
-     "year": 2026,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/7118328?timestamp=20260623122237"
-    },
-    {
-     "rank": 32,
      "isbn13": "9791199017818",
      "title": "마음을 읽는 감각",
      "author": "구범준",
@@ -2942,6 +2932,16 @@
      "year": 2026,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/7128692?timestamp=20260915122522"
+    },
+    {
+     "rank": 32,
+     "isbn13": "9791139729351",
+     "title": "사이토 히토리의 어떻게 살 것인가",
+     "author": "사이토 히토리",
+     "publisher": "현대지성",
+     "year": 2026,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/7118328?timestamp=20260623122237"
     },
     {
      "rank": 33,
@@ -3005,16 +3005,6 @@
     },
     {
      "rank": 39,
-     "isbn13": "9791189217136",
-     "title": "김경일의 지혜로운 인간생활",
-     "author": "김경일",
-     "publisher": "저녁달",
-     "year": 2022,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6043490?timestamp=20261022124143"
-    },
-    {
-     "rank": 40,
      "isbn13": "9788954637169",
      "title": "(법륜 스님의) 행복",
      "author": "법륜",
@@ -3022,6 +3012,16 @@
      "year": 2016,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/692274?timestamp=20241107114131"
+    },
+    {
+     "rank": 40,
+     "isbn13": "9791189217136",
+     "title": "김경일의 지혜로운 인간생활",
+     "author": "김경일",
+     "publisher": "저녁달",
+     "year": 2022,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6043490?timestamp=20261022124143"
     },
     {
      "rank": 41,
@@ -3351,16 +3351,6 @@
     },
     {
      "rank": 23,
-     "isbn13": "9791165210991",
-     "title": "수학의 쓸모",
-     "author": "닉 폴슨, 제임스 스콧",
-     "publisher": "더퀘스트",
-     "year": 2020,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/5323037?timestamp=20261001121435"
-    },
-    {
-     "rank": 24,
      "isbn13": "9791164051335",
      "title": "미적분의 힘",
      "author": "스티븐 스트로가츠",
@@ -3368,6 +3358,16 @@
      "year": 2021,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/5840646?timestamp=20260319123104"
+    },
+    {
+     "rank": 24,
+     "isbn13": "9791165210991",
+     "title": "수학의 쓸모",
+     "author": "닉 폴슨, 제임스 스콧",
+     "publisher": "더퀘스트",
+     "year": 2020,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/5323037?timestamp=20261001121435"
     },
     {
      "rank": 25,
@@ -3401,16 +3401,6 @@
     },
     {
      "rank": 28,
-     "isbn13": "9788965708063",
-     "title": "시간은 흐르지 않는다",
-     "author": "카를로 로벨리",
-     "publisher": "쌤앤파커스",
-     "year": 2019,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/4955255?timestamp=20260326115305"
-    },
-    {
-     "rank": 29,
      "isbn13": "9791124575406",
      "title": "우리는 서로를 통해 존재한다",
      "author": "카를로 로벨리",
@@ -3418,6 +3408,16 @@
      "year": 2026,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/7308159?timestamp=20260924122358"
+    },
+    {
+     "rank": 29,
+     "isbn13": "9788965708063",
+     "title": "시간은 흐르지 않는다",
+     "author": "카를로 로벨리",
+     "publisher": "쌤앤파커스",
+     "year": 2019,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/4955255?timestamp=20260326115305"
     },
     {
      "rank": 30,
@@ -3481,16 +3481,6 @@
     },
     {
      "rank": 36,
-     "isbn13": "9791169257176",
-     "title": "아주 위험한 과학책",
-     "author": "랜들 먼로",
-     "publisher": "시공사",
-     "year": 2023,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6333047?timestamp=20260108151947"
-    },
-    {
-     "rank": 37,
      "isbn13": "9791139730395",
      "title": "수학이 쉬워지는 최소한의 세계사",
      "author": "후쿠스케",
@@ -3500,27 +3490,17 @@
      "cover_url": "https://t1.daumcdn.net/lbook/image/7188801?timestamp=20260531095030"
     },
     {
-     "rank": 38,
-     "isbn13": "9791164380602",
-     "title": "코믹 메이플 스토리 수학도둑 9",
-     "author": "송도수",
-     "publisher": "서울문화사",
-     "year": 2019,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/4941743?timestamp=20260317114159"
-    },
-    {
-     "rank": 39,
-     "isbn13": "9791191122459",
-     "title": "과학을 보다",
-     "author": "김범준, 서균렬, 우주먼지, 정영진",
-     "publisher": "알파미디어",
+     "rank": 37,
+     "isbn13": "9791169257176",
+     "title": "아주 위험한 과학책",
+     "author": "랜들 먼로",
+     "publisher": "시공사",
      "year": 2023,
      "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6479414?timestamp=20250802143117"
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6333047?timestamp=20260108151947"
     },
     {
-     "rank": 40,
+     "rank": 38,
      "isbn13": "9791164384174",
      "title": "(코믹 메이플스토리) 수학도둑:창의편",
      "author": "송도수",
@@ -3530,7 +3510,7 @@
      "cover_url": "https://t1.daumcdn.net/lbook/image/5952457?timestamp=20260911140053"
     },
     {
-     "rank": 41,
+     "rank": 39,
      "isbn13": "9788952773326",
      "title": "위험한 과학책",
      "author": "랜들 먼로",
@@ -3538,6 +3518,26 @@
      "year": 2015,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/645530?timestamp=20260317110902"
+    },
+    {
+     "rank": 40,
+     "isbn13": "9791164380602",
+     "title": "코믹 메이플 스토리 수학도둑 9",
+     "author": "송도수",
+     "publisher": "서울문화사",
+     "year": 2019,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/4941743?timestamp=20260317114159"
+    },
+    {
+     "rank": 41,
+     "isbn13": "9791191122459",
+     "title": "과학을 보다",
+     "author": "김범준, 서균렬, 우주먼지, 정영진",
+     "publisher": "알파미디어",
+     "year": 2023,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6479414?timestamp=20250802143117"
     },
     {
      "rank": 42,
@@ -3561,16 +3561,6 @@
     },
     {
      "rank": 44,
-     "isbn13": "9788968334498",
-     "title": "(게으른 자를 위한) 수상한 화학책",
-     "author": "이광렬",
-     "publisher": "블랙피쉬",
-     "year": 2024,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6592827?timestamp=20251122150634"
-    },
-    {
-     "rank": 45,
      "isbn13": "9791158464400",
      "title": "서울대 공대 아빠의 수학 비밀 노트",
      "author": "이창준",
@@ -3578,6 +3568,16 @@
      "year": 2025,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/6869875?timestamp=20261001124119"
+    },
+    {
+     "rank": 45,
+     "isbn13": "9788962627244",
+     "title": "시뮬레이션 우주",
+     "author": "박권",
+     "publisher": "동아시아",
+     "year": 2026,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/7273954?timestamp=20260816123103"
     },
     {
      "rank": 46,
@@ -3591,6 +3591,26 @@
     },
     {
      "rank": 47,
+     "isbn13": "9788968334498",
+     "title": "(게으른 자를 위한) 수상한 화학책",
+     "author": "이광렬",
+     "publisher": "블랙피쉬",
+     "year": 2024,
+     "pages": null,
+     "cover_url": "https://t1.daumcdn.net/lbook/image/6592827?timestamp=20251122150634"
+    },
+    {
+     "rank": 48,
+     "isbn13": "9788968335365",
+     "title": "화학자K의 추리 과학실",
+     "author": "이광렬 지음",
+     "publisher": "백도씨",
+     "year": 2026,
+     "pages": null,
+     "cover_url": null
+    },
+    {
+     "rank": 49,
      "isbn13": "9791175780446",
      "title": "과학적으로 옳다는 착각",
      "author": "지바 사토시",
@@ -3600,7 +3620,7 @@
      "cover_url": "https://t1.daumcdn.net/lbook/image/7289472?timestamp=20260910122352"
     },
     {
-     "rank": 48,
+     "rank": 50,
      "isbn13": "9791191013122",
      "title": "더 이상한 수학책",
      "author": "벤 올린",
@@ -3608,26 +3628,6 @@
      "year": 2021,
      "pages": null,
      "cover_url": "https://t1.daumcdn.net/lbook/image/5604080?timestamp=20251219143035"
-    },
-    {
-     "rank": 49,
-     "isbn13": "9788962627244",
-     "title": "시뮬레이션 우주",
-     "author": "박권",
-     "publisher": "동아시아",
-     "year": 2026,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/7273954?timestamp=20260816123103"
-    },
-    {
-     "rank": 50,
-     "isbn13": "9791194033400",
-     "title": "엉뚱한 과학책",
-     "author": "김진우",
-     "publisher": "빅피시",
-     "year": 2024,
-     "pages": null,
-     "cover_url": "https://t1.daumcdn.net/lbook/image/6743516?timestamp=20260410121713"
     }
    ]
   }
