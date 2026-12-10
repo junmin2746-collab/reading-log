@@ -1,4 +1,4 @@
-# 독서로그 공개 페이지 (GitHub Pages용 폴더)
+# ZOO북로그 공개 페이지 (GitHub Pages용 폴더)
 
 이 폴더의 파일만 **Public 저장소 루트**에 올린다. 앱 소스·`tool/.env`·`lib/secrets.dart`는 절대 올리지 않는다(이 폴더에는 키가 없다).
 
